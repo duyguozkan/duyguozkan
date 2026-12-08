@@ -28,6 +28,10 @@ Bilgisayar Programcılığı öğrencisiyim. Flutter ile mobil uygulama, Python 
 
 BugünNereye, şehirde yeni yerler keşfetmeyi ve arkadaşlarınla ortak görevler tamamlamayı bir araya getiren bir mobil uygulama.
 
+<p align="center">
+  <img src="bugunnereye-home.webp" width="300" alt="BugünNereye ana ekranı: Günün Keşfi, Frekans ve uygulama modülleri">
+</p>
+
 | Modül | Uygulamadaki yeri |
 | --- | --- |
 | **FİRAR** | Harita üzerinden şehirdeki yerleri keşfetme |
