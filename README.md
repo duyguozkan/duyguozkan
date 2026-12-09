@@ -9,6 +9,7 @@
 <p align="center">
   <a href="https://bugunnereye.meccode.com"><img alt="BugünNereye uygulamasını keşfet" src="https://img.shields.io/badge/BUG%C3%9CNNEREYE-UYGULAMAYI%20KE%C5%9EFET-FFC857?style=for-the-badge&amp;labelColor=101D34&amp;logo=android&amp;logoColor=white"></a>
   <a href="https://github.com/duyguozkan/bugunnereye"><img alt="BugünNereye GitHub deposu" src="https://img.shields.io/badge/GITHUB-PROJE%20DEPOSU-168CCC?style=for-the-badge&amp;labelColor=101D34&amp;logo=github&amp;logoColor=white"></a>
+  <a href="https://www.linkedin.com/in/duygu-%C3%B6zkan1890"><img alt="Duygu Özkan LinkedIn profili" src="https://img.shields.io/badge/LinkedIn-PROF%C4%B0L-0A66C2?style=for-the-badge&amp;labelColor=101D34"></a>
 </p>
 
 ## Öne çıkan proje · BugünNereye
@@ -20,12 +21,6 @@
     </td>
     <td width="61%" valign="top">
       <p>Şehirde yeni yerler keşfetmeyi, keşifleri paylaşmayı ve arkadaşlarla ekip görevlerine katılmayı bir araya getiren bir Android uygulaması.</p>
-      <p><strong>Projede üstlendiğim işler</strong></p>
-      <ul>
-        <li>Ekip koordinasyonu ve modüllerin uygulamaya entegrasyonu</li>
-        <li>Mobil arayüz tasarımı ve geliştirme</li>
-        <li>Android testleri ve yayın süreci</li>
-      </ul>
       <p><strong>Uygulama içinden</strong></p>
       <ul>
         <li><strong>FİRAR</strong> · Haritada yakın yerleri keşfet</li>
@@ -36,6 +31,15 @@
     </td>
   </tr>
 </table>
+
+## BugünNereye’de üstlendiğim çalışmalar
+
+| Alan | Katkım |
+| --- | --- |
+| **Ekip liderliği** | İş bölümü, geliştirme takibi ve modüllerin tek uygulamada birleştirilmesi |
+| **Mobil arayüz** | Ana sayfa ve modül tasarımları, normal ve yılbaşı temalarının hazırlanması |
+| **Test ve yayın** | Android testleri, APK yayını ve güncelleme süreci |
+| **Oyun tasarımı** | *Malikâne Sakinleri* oyununun tasarımı |
 
 ## Çalıştığım teknolojiler
 
