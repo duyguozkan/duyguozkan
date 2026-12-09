@@ -1,18 +1,43 @@
-<div align="center">
+<p align="center">
+  <img width="100%" alt="Duygu Özkan · Flutter · Python · FastAPI · BugünNereye" src="profile-banner.webp">
+</p>
 
-<img width="100%" alt="Duygu Özkan · Flutter · Python · FastAPI · BugünNereye" src="profile-banner.webp">
+<p align="center">
+  Bilgisayar Programcılığı öğrencisiyim. Flutter ile mobil uygulamalar, Python ve FastAPI ile API’ler geliştiriyorum. <strong>BugünNereye</strong> projesinde ekibi ve geliştirme sürecini koordine ediyorum.
+</p>
 
-<img width="620" alt="Mobil uygulama ve API geliştirme. BugünNereye proje lideri." src="https://readme-typing-svg.demolab.com/?font=Share+Tech+Mono&amp;size=20&amp;pause=1100&amp;color=168CCC&amp;center=true&amp;vCenter=true&amp;width=620&amp;lines=%3E%20Flutter%20ile%20mobil%20uygulama%20geli%C5%9Ftiriyorum;%3E%20Python%20ve%20FastAPI%20ile%20API%20geli%C5%9Ftiriyorum;%3E%20Bug%C3%BCnNereye%20projesini%20y%C3%BCr%C3%BCt%C3%BCyorum">
+<p align="center">
+  <a href="https://bugunnereye.meccode.com"><img alt="BugünNereye uygulamasını keşfet" src="https://img.shields.io/badge/BUG%C3%9CNNEREYE-UYGULAMAYI%20KE%C5%9EFET-FFC857?style=for-the-badge&amp;labelColor=101D34&amp;logo=android&amp;logoColor=white"></a>
+  <a href="https://github.com/duyguozkan/bugunnereye"><img alt="BugünNereye GitHub deposu" src="https://img.shields.io/badge/GITHUB-PROJE%20DEPOSU-168CCC?style=for-the-badge&amp;labelColor=101D34&amp;logo=github&amp;logoColor=white"></a>
+</p>
 
-<a href="https://github.com/duyguozkan/bugunnereye"><img alt="BugünNereye projesini aç" src="https://img.shields.io/badge/BUG%C3%9CNNEREYE-PROJEY%C4%B0%20A%C3%87-FFC857?style=for-the-badge&amp;labelColor=101D34&amp;logo=github&amp;logoColor=white"></a>
+## Öne çıkan proje · BugünNereye
 
-</div>
+<table>
+  <tr>
+    <td width="39%" align="center" valign="top">
+      <img src="bugunnereye-home.webp" width="240" alt="BugünNereye uygulamasının ana ekranı">
+    </td>
+    <td width="61%" valign="top">
+      <p>Şehirde yeni yerler keşfetmeyi, keşifleri paylaşmayı ve arkadaşlarla ekip görevlerine katılmayı bir araya getiren bir Android uygulaması.</p>
+      <p><strong>Projede üstlendiğim işler</strong></p>
+      <ul>
+        <li>Ekip koordinasyonu ve modüllerin uygulamaya entegrasyonu</li>
+        <li>Mobil arayüz tasarımı ve geliştirme</li>
+        <li>Android testleri ve yayın süreci</li>
+      </ul>
+      <p><strong>Uygulama içinden</strong></p>
+      <ul>
+        <li><strong>FİRAR</strong> · Haritada yakın yerleri keşfet</li>
+        <li><strong>KOMBO</strong> · Ekip kur ve ortak görevleri tamamla</li>
+        <li><strong>HERO X</strong> · Şehir görevlerine katıl ve puan kazan</li>
+        <li><strong>KAOS</strong> · Arkadaşlarınla mesajlaş</li>
+      </ul>
+    </td>
+  </tr>
+</table>
 
-## Hakkımda
-
-Bilgisayar Programcılığı öğrencisiyim. Flutter ile mobil uygulama, Python ve FastAPI ile sunucu tarafı geliştiriyorum. **BugünNereye** projesinde ekip koordinasyonunu ve geliştirme sürecini yürütüyorum.
-
-## Teknolojiler
+## Çalıştığım teknolojiler
 
 <p>
   <img alt="Flutter" src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&amp;logo=flutter&amp;logoColor=white">
@@ -21,21 +46,3 @@ Bilgisayar Programcılığı öğrencisiyim. Flutter ile mobil uygulama, Python 
   <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-007D73?style=for-the-badge&amp;logo=fastapi&amp;logoColor=white">
   <img alt="GitHub" src="https://img.shields.io/badge/GitHub-24292F?style=for-the-badge&amp;logo=github&amp;logoColor=white">
 </p>
-
-## Öne çıkan proje
-
-### [BugünNereye](https://github.com/duyguozkan/bugunnereye)
-
-BugünNereye, şehirde yeni yerler keşfetmeyi ve arkadaşlarınla ortak görevler tamamlamayı bir araya getiren bir mobil uygulama.
-
-<p align="center">
-  <img src="bugunnereye-home.webp" width="300" alt="BugünNereye ana ekranı: Günün Keşfi, Frekans ve uygulama modülleri">
-</p>
-
-| Modül | Uygulamadaki yeri |
-| --- | --- |
-| **FİRAR** | Harita üzerinden şehirdeki yerleri keşfetme |
-| **KOMBO** | Ekip kurma ve ortak görevleri tamamlama |
-| **HERO X** | Şehir görevlerine katılma ve puan kazanma |
-| **KAOS** | Arkadaşlarla mesajlaşma |
-
