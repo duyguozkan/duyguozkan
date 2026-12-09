@@ -3,6 +3,10 @@
 </p>
 
 <p align="center">
+  <img width="650" alt="Flutter ile mobil uygulama, Python ve FastAPI ile API geliştirme, BugünNereye proje liderliği ve oyun tasarımı" src="https://readme-typing-svg.demolab.com/?font=Share+Tech+Mono&amp;size=18&amp;duration=2200&amp;pause=1300&amp;color=49C8FF&amp;center=true&amp;vCenter=true&amp;width=650&amp;height=38&amp;lines=Flutter%20ile%20mobil%20uygulama;Python%20ve%20FastAPI%20ile%20API%20geli%C5%9Ftirme;Bug%C3%BCnNereye%20%C2%B7%20Proje%20liderli%C4%9Fi%20ve%20oyun%20tasar%C4%B1m%C4%B1">
+</p>
+
+<p align="center">
   Bilgisayar Programcılığı öğrencisiyim. Flutter ile mobil uygulamalar, Python ve FastAPI ile API’ler geliştiriyorum. <strong>BugünNereye</strong> projesinde ekibi ve geliştirme sürecini koordine ediyorum.
 </p>
 
