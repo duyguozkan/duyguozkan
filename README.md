@@ -21,7 +21,8 @@
 <table>
   <tr>
     <td width="39%" align="center" valign="top">
-      <img src="bugunnereye-home.webp" width="240" alt="BugünNereye uygulamasının ana ekranı">
+      <img src="bugunnereye-demo.gif" width="226" alt="BugünNereye ekran önizlemesi: Ana sayfa, FİRAR ve KOMBO"><br>
+      <sub>Ana sayfa → FİRAR → KOMBO</sub>
     </td>
     <td width="61%" valign="top">
       <p>Şehirde yeni yerler keşfetmeyi, keşifleri paylaşmayı ve arkadaşlarla ekip görevlerine katılmayı bir araya getiren bir Android uygulaması.</p>
