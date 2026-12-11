@@ -12,7 +12,7 @@
 
 <p align="center">
   <a href="https://bugunnereye.meccode.com"><img alt="BugünNereye uygulamasını keşfet" src="https://img.shields.io/badge/BUG%C3%9CNNEREYE-UYGULAMAYI%20KE%C5%9EFET-FFC857?style=for-the-badge&amp;labelColor=101D34&amp;logo=android&amp;logoColor=white"></a>
-  <a href="https://github.com/duyguozkan/bugunnereye"><img alt="BugünNereye GitHub deposu" src="https://img.shields.io/badge/GITHUB-PROJE%20DEPOSU-168CCC?style=for-the-badge&amp;labelColor=101D34&amp;logo=github&amp;logoColor=white"></a>
+  <a href="https://github.com/duyguozkan/bugunnereye-tanitim"><img alt="BugünNereye tanıtım deposu" src="https://img.shields.io/badge/GITHUB-PROJE%20V%C4%B0TR%C4%B0N%C4%B0-168CCC?style=for-the-badge&amp;labelColor=101D34&amp;logo=github&amp;logoColor=white"></a>
   <a href="https://www.linkedin.com/in/duyguozkan-/"><img alt="Duygu Özkan LinkedIn profili" src="https://img.shields.io/badge/LinkedIn-PROF%C4%B0L-0A66C2?style=for-the-badge&amp;labelColor=101D34"></a>
 </p>
 
@@ -21,7 +21,7 @@
 <table>
   <tr>
     <td width="35%" align="center" valign="top">
-      <img src="bugunnereye-demo.gif" width="226" alt="BugünNereye Android uygulamasının demosu: Ana sayfa, FİRAR haritası ve KOMBO ekip görevleri"><br>
+      <a href="https://github.com/duyguozkan/bugunnereye-tanitim#uygulamadan-ekranlar"><img src="bugunnereye-demo.gif" width="226" alt="BugünNereye Android uygulamasının demosu: Ana sayfa, FİRAR haritası ve KOMBO ekip görevleri"></a><br>
       <sub>Ana sayfa · FİRAR · KOMBO</sub>
     </td>
     <td width="65%" valign="top">
@@ -35,7 +35,7 @@
       </p>
       <p><strong>Rolüm</strong> · Proje liderliği, mobil arayüz tasarımı ve Android yayın süreci<br>
       <strong>Teknoloji</strong> · Flutter, Dart, Python ve FastAPI</p>
-      <p><a href="https://bugunnereye.meccode.com"><strong>Uygulamayı keşfet ↗</strong></a> · <a href="https://github.com/duyguozkan/bugunnereye">Proje deposu ↗</a></p>
+      <p><a href="https://bugunnereye.meccode.com"><strong>Uygulamayı keşfet ↗</strong></a> · <a href="https://github.com/duyguozkan/bugunnereye-tanitim">Ekranlar ve proje ekibi ↗</a></p>
     </td>
   </tr>
 </table>
@@ -51,20 +51,20 @@
 
 ## Çalıştığım teknolojiler
 
-<p>
-  <img alt="Flutter" src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&amp;logo=flutter&amp;logoColor=white">
-  <img alt="Dart" src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&amp;logo=dart&amp;logoColor=white">
-  <img alt="Python" src="https://img.shields.io/badge/Python-306998?style=for-the-badge&amp;logo=python&amp;logoColor=white">
-  <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-007D73?style=for-the-badge&amp;logo=fastapi&amp;logoColor=white">
-  <img alt="GitHub" src="https://img.shields.io/badge/GitHub-24292F?style=for-the-badge&amp;logo=github&amp;logoColor=white">
-</p>
+**Mobil**  
+<img alt="Flutter" src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&amp;logo=flutter&amp;logoColor=white">
+<img alt="Dart" src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&amp;logo=dart&amp;logoColor=white">
 
-<p align="center">
-  <a href="https://git-scm.com/"><img width="72" height="72" alt="Git" src="https://skillicons.dev/icons?i=git"></a>
-  <a href="https://github.com/features/actions"><img width="72" height="72" alt="GitHub Actions" src="https://skillicons.dev/icons?i=githubactions"></a>
-  <a href="https://www.openapis.org/"><img width="72" height="72" alt="OpenAPI" src="assets/profile/openapi.svg"></a>
-  <img width="72" height="72" alt="SQL" src="assets/profile/sql.svg">
-</p>
+**Sunucu ve veri**  
+<img alt="Python" src="https://img.shields.io/badge/Python-306998?style=for-the-badge&amp;logo=python&amp;logoColor=white">
+<img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-007D73?style=for-the-badge&amp;logo=fastapi&amp;logoColor=white">  
+<a href="https://www.openapis.org/"><img width="72" height="72" alt="OpenAPI" src="assets/profile/openapi.svg"></a>
+<img width="72" height="72" alt="SQL" src="assets/profile/sql.svg">
+
+**Geliştirme araçları**  
+<img alt="GitHub" src="https://img.shields.io/badge/GitHub-24292F?style=for-the-badge&amp;logo=github&amp;logoColor=white">  
+<a href="https://git-scm.com/"><img width="72" height="72" alt="Git" src="https://skillicons.dev/icons?i=git"></a>
+<a href="https://github.com/features/actions"><img width="72" height="72" alt="GitHub Actions" src="https://skillicons.dev/icons?i=githubactions"></a>
 
 <img width="100%" src="assets/profile/divider.svg" alt="">
 
