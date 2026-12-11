@@ -1,11 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="410" height="190" viewBox="0 0 410 190" role="img"><title>Katkı serisi · Son 1 yıl</title>
-    <defs>
-      <linearGradient id="streak-bg" x2="0.92" y2="1">
-        <stop stop-color="#162e55"/><stop offset=".48" stop-color="#09182e"/><stop offset="1" stop-color="#10233e"/>
-      </linearGradient>
-      <linearGradient id="streak-edge" x2="1" y2=".8">
-        <stop stop-color="#39b7ff"/><stop offset=".6" stop-color="#28456b"/><stop offset="1" stop-color="#4ff4da"/>
-      </linearGradient>
-    </defs>
-    <rect x="1" y="1" width="408" height="188" rx="24" fill="url(#streak-bg)" stroke="url(#streak-edge)" stroke-width="2"/>
-    <path d="M24 2h90" stroke="#4ff4da" stroke-width="2" stroke-linecap="round"/><g font-family="system-ui,sans-serif"><text x="28" y="43" font-size="23" fill="#e6f2ff">Katkı serisi · Son 1 yıl</text><path d="M28 71h22" stroke="#49c8ff" stroke-width="3" stroke-linecap="round"/><text x="28" y="116" font-size="32" fill="#49c8ff">1 gün</text><text x="28" y="147" font-size="13" fill="#bed3ee">Güncel seri</text><path d="M213 71h22" stroke="#43f2da" stroke-width="3" stroke-linecap="round"/><text x="213" y="116" font-size="32" fill="#43f2da">2 gün</text><text x="213" y="147" font-size="13" fill="#bed3ee">En uzun seri</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="410" height="124" viewBox="0 0 410 124" role="img"><title>Katkı serisi · Son 1 yıl</title><rect x=".5" y=".5" width="409" height="123" rx="9" fill="#111923" stroke="#334154"/><g font-family="system-ui,sans-serif"><text x="20" y="28" font-size="17" fill="#e6f2ff">Katkı serisi · Son 1 yıl</text><text x="20" y="70" font-size="24" fill="#49c8ff">1 gün</text><text x="20" y="91" font-size="13" fill="#bed3ee">Güncel seri</text><text x="205" y="70" font-size="24" fill="#43f2da">2 gün</text><text x="205" y="91" font-size="13" fill="#bed3ee">En uzun seri</text></g></svg>
