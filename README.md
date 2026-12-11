@@ -7,14 +7,16 @@
 </p>
 
 <p align="center">
-  Bilgisayar Programcılığı öğrencisiyim. Flutter tabanlı Android uygulaması <strong>BugünNereye</strong> projesinde ekibi, arayüz çalışmalarını ve geliştirme sürecini koordine ediyorum.
-</p>
-
-<p align="center">
   <a href="https://bugunnereye.meccode.com"><img alt="BugünNereye uygulamasını keşfet" src="https://img.shields.io/badge/BUG%C3%9CNNEREYE-UYGULAMAYI%20KE%C5%9EFET-FFC857?style=for-the-badge&amp;labelColor=101D34&amp;logo=android&amp;logoColor=white"></a>
   <a href="https://github.com/duyguozkan/bugunnereye-tanitim"><img alt="BugünNereye tanıtım deposu" src="https://img.shields.io/badge/GITHUB-PROJE%20V%C4%B0TR%C4%B0N%C4%B0-168CCC?style=for-the-badge&amp;labelColor=101D34&amp;logo=github&amp;logoColor=white"></a>
   <a href="https://www.linkedin.com/in/duyguozkan-/"><img alt="Duygu Özkan LinkedIn profili" src="https://img.shields.io/badge/LinkedIn-PROF%C4%B0L-0A66C2?style=for-the-badge&amp;labelColor=101D34"></a>
 </p>
+
+## Hakkımda
+
+Bilgisayar Programcılığı öğrencisiyim. Flutter ile Android uygulamaları geliştiriyorum. **BugünNereye** projesinde ekibin iş bölümünü ve geliştirme sürecini yönetiyor, mobil arayüz tasarımı ve Android testleri üzerinde çalışıyorum.
+
+Tasarladığım **Malikâne Sakinleri** oyununu BugünNereye’nin **OYUN** sayfasında yayımladım.
 
 ## Öne çıkan proje · BugünNereye
 
