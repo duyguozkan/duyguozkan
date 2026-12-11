@@ -4,7 +4,6 @@ from datetime import date, timedelta
 from html import escape
 from pathlib import Path
 import json
-import math
 import os
 import re
 from urllib.request import Request, urlopen
@@ -77,67 +76,6 @@ def svg(name, title, width, height, body):
 
 
 def contributions(days):
-    start = days[0][0] - timedelta(days=(days[0][0].weekday() + 1) % 7)
-    blocks = []
-    for day, count in days:
-        week, weekday = divmod((day - start).days, 7)
-        x = 80 + week * 13.6 - weekday * 7.5
-        y = 103 + week * .55 + weekday * 10
-        height = min(67, round(y - 58), round(15 * math.log2(count + 1)))
-        top = y - height
-        color = GOLD if count >= 5 else "#43f2da" if count >= 2 else BLUE if count else "#263448"
-        sides = ""
-        if height:
-            sides = (f'<path fill="#1362b0" d="M{x},{top+8}l6,-3v{height}l-6,3z"/>'
-                     f'<path fill="#225486" d="M{x},{top+8}l-6,-3v{height}l6,3z"/>'
-                     f'<path fill="none" stroke="{color}" opacity=".65" d="M{x},{top+8}v{height}"/>')
-        glow = f' class="peak" filter="url(#peak)"' if count else ""
-        blocks.append(f'<g><title>{day.isoformat()} · {count} katkı</title>{sides}'
-                      f'<path{glow} fill="{color}" d="M{x},{top+2}l6,3 -6,3 -6,-3z"/></g>')
-    interval = f"{days[0][0]:%d.%m.%Y} – {days[-1][0]:%d.%m.%Y}"
-    legend = "".join(
-        f'<circle cx="{440 + i * 94}" cy="219" r="3" fill="{color}"/>'
-        + label(453 + i * 94, 223, caption, 13, "#bed3ee")
-        for i, (caption, color) in enumerate([("0", "#405a7c"), ("1", BLUE), ("2–4", "#43f2da"), ("5+", GOLD)])
-    )
-    svg("contributions-3d", "3D katkı takvimi", WIDTH, 242,
-        '<style>.peak{animation:glow 4s ease-in-out infinite}@keyframes glow{50%{opacity:.62}}'
-        '@media(prefers-reduced-motion:reduce){.peak{animation:none}}</style>'
-        '<defs><filter id="peak" x="-100%" y="-150%" width="300%" height="400%">'
-        '<feGaussianBlur stdDeviation="2" result="glow"/><feMerge><feMergeNode in="glow"/>'
-        '<feMergeNode in="SourceGraphic"/></feMerge></filter></defs>'
-        + label(20, 49, interval, 12, "#aac6e6")
-        + "".join(blocks) + label(20, 223, "Günlük katkı", 12, "#bed3ee") + legend)
-
-    recent = days[-30:]
-    maximum = max(1, *(count for _, count in recent))
-    axis_step = max(1, math.ceil(maximum / 4))
-    ticks = list(range(0, maximum + axis_step, axis_step))
-    scale_max = ticks[-1]
-    base = 153
-    points = [(54 + i * 25.65, base - count / scale_max * 101) for i, (_, count) in enumerate(recent)]
-    line = " ".join(f"{x:.1f},{y:.1f}" for x, y in points)
-    grid = "".join(
-        f'<path d="M54,{base-value/scale_max*101:.1f}H808" stroke="#283649" stroke-dasharray="2 5"/>'
-        + label(29, base - value / scale_max * 101 + 4, value, 12, "#9fb9d9")
-        for value in ticks
-    )
-    markers = "".join(
-        f'<circle cx="{x:.1f}" cy="{y:.1f}" r="3.5" fill="{GOLD if count == maximum else "#43f2da"}">'
-        f'<title>{day.isoformat()} · {count} katkı</title></circle>'
-        for (x, y), (day, count) in zip(points, recent) if count
-    )
-    dates = "".join(label(points[i][0] - 12, 176, recent[i][0].strftime("%d.%m"), 12, "#bed3ee")
-                    for i in [0, 7, 14, 21, 29])
-    svg("activity", "Günlük aktivite · Son 30 gün", WIDTH, 192,
-        '<defs><linearGradient id="line-color"><stop stop-color="#3ab4ff"/><stop offset=".6" stop-color="#43f2da"/>'
-        '<stop offset="1" stop-color="#ffc857"/></linearGradient>'
-        '<linearGradient id="area" x2="0" y2="1"><stop stop-color="#43f2da" stop-opacity=".30"/>'
-        '<stop offset="1" stop-color="#43f2da" stop-opacity="0"/></linearGradient></defs>'
-        + grid + f'<polygon points="{points[0][0]},{base} {line} {points[-1][0]},{base}" fill="url(#area)"/>'
-        + f'<polyline points="{line}" fill="none" stroke="url(#line-color)" stroke-width="2" stroke-linejoin="round"/>'
-        + markers + dates)
-
     longest = run = 0
     for _, count in days:
         run = run + 1 if count else 0
@@ -166,18 +104,49 @@ def panel(name, title, values, width=410, height=124):
     svg(name, title, width, height, body)
 
 
-def dashboard():
-    names = ("stats", "streak", "trophy", "languages")
-    cards = []
-    for index, name in enumerate(names):
-        document = (OUT / f"{name}.svg").read_text(encoding="utf-8").strip()
-        x, y = (index % 2) * 430, (index // 2) * 138
-        cards.append(f'<g transform="translate({x},{y})">{document}</g>')
-    (OUT / "dashboard.svg").write_text(
-        '<svg xmlns="http://www.w3.org/2000/svg" width="840" height="262" viewBox="0 0 840 262" role="img">'
-        '<title>GitHub istatistikleri, katkı serisi, Trophy ve dil dağılımı</title>'
-        + "".join(cards) + '</svg>\n', encoding="utf-8"
+def dashboard(days, total, current, longest, repos, stars, trophies, language_summary):
+    grid = []
+    first = days[0][0]
+    for day, count in days:
+        week, weekday = divmod((day - first).days + (first.weekday() + 1) % 7, 7)
+        color = GOLD if count >= 5 else "#50d9ba" if count >= 2 else BLUE if count else "#2a394a"
+        grid.append(f'<rect x="{20 + week * 7.8:.1f}" y="{77 + weekday * 7}" width="5.8" height="5" '
+                    f'rx="1" fill="{color}"><title>{day.isoformat()} · {count} katkı</title></rect>')
+
+    recent = days[-30:]
+    maximum = max(1, *(count for _, count in recent))
+    points = [(459 + index * 12.4, 121 - count * 44 / maximum)
+              for index, (_, count) in enumerate(recent)]
+    line = " ".join(f"{x:.1f},{y:.1f}" for x, y in points)
+    markers = "".join(
+        f'<circle cx="{x:.1f}" cy="{y:.1f}" r="2.8" fill="{GOLD if count == maximum else BLUE}">'
+        f'<title>{day.isoformat()} · {count} katkı</title></circle>'
+        for (x, y), (day, count) in zip(points, recent) if count
     )
+
+    metrics = [
+        f"{total} yıllık katkı", f"{repos} açık depo", f"{stars} yıldız",
+        f"{current} gün güncel seri", f"{longest} gün en uzun seri",
+    ]
+    body = "".join(label(x, 29, value, 15) for x, value in zip((20, 175, 315, 437, 627), metrics))
+    body += (
+        '<path d="M20 43H820M20 133H820" stroke="#334154"/>'
+        + label(20, 63, "Katkı takvimi · Son 1 yıl", 13, "#bed3ee")
+        + label(459, 63, "Günlük aktivite · Son 30 gün", 13, "#bed3ee")
+        + "".join(grid)
+        + '<path d="M459 121H820" stroke="#334154"/>'
+        + f'<polyline points="{line}" fill="none" stroke="{BLUE}" stroke-width="1.65" stroke-linejoin="round"/>'
+        + markers
+        + label(20, 153, "Kilometre taşları · " + " / ".join(value for value, _ in trophies), 12, "#bed3ee")
+        + label(459, 153, "Diller · " + language_summary, 12, "#bed3ee")
+    )
+    artwork = (
+        '<svg xmlns="http://www.w3.org/2000/svg" width="840" height="167" viewBox="0 0 840 167" role="img">'
+        '<title>GitHub katkı ve istatistik özeti</title>'
+        '<rect width="840" height="167" rx="6" fill="#111923"/>'
+        '<g font-family="system-ui,sans-serif">' + body + '</g></svg>\n'
+    )
+    (OUT / "dashboard.svg").write_text(artwork, encoding="utf-8")
 
 
 def languages(repos):
@@ -191,7 +160,7 @@ def languages(repos):
         svg("languages", "Dil dağılımı", 410, 124,
             label(20, 64, "Henüz ölçülebilir dil verisi yok.", 16, "#bed3ee")
             + label(20, 87, "Kaynak: herkese açık, fork olmayan depolar", 14, "#bed3ee"))
-        return
+        return "Henüz ölçülebilir veri yok"
     colors = [BLUE, "#43f2da", GOLD, "#5985e6", "#adbcf8", "#8195af"]
     top = totals.most_common(5)
     if remainder := total - sum(count for _, count in top):
@@ -206,6 +175,7 @@ def languages(repos):
                          f"{language} · %{share * 100:.1f}", 14, colors[index]))
         x += length
     svg("languages", "Dil dağılımı · Açık depolar", 410, 124, body)
+    return " / ".join(f"{name[:20]} %{100 * count / total:.0f}" for name, count in top[:2])
 
 
 def recent_activity(events):
@@ -269,8 +239,9 @@ def main():
     ] if actual >= threshold]
     panel("trophy", "Trophy · Kilometre taşları",
           trophies or [("—", "Henüz ödül kazanılmadı")])
-    languages(repos)
-    dashboard()
+    language_summary = languages(repos)
+    dashboard(days, contributions_total, current, longest, len(repos), stars,
+              trophies or [("—", "")], language_summary)
     recent_activity(events)
 
 
