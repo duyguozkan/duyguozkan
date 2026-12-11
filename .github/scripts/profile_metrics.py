@@ -41,23 +41,7 @@ def label(x, y, value, size=16, color="#e6f2ff"):
     return f'<text x="{x}" y="{y}" font-size="{size}" fill="{color}">{escape(str(value))}</text>'
 
 
-def recent_activity_frame(name, width, height):
-    return f"""
-    <defs>
-      <linearGradient id="{name}-bg" x2="0.92" y2="1">
-        <stop stop-color="#162e55"/><stop offset=".48" stop-color="#09182e"/><stop offset="1" stop-color="#10233e"/>
-      </linearGradient>
-      <linearGradient id="{name}-edge" x2="1" y2=".8">
-        <stop stop-color="#39b7ff"/><stop offset=".6" stop-color="#28456b"/><stop offset="1" stop-color="#4ff4da"/>
-      </linearGradient>
-    </defs>
-    <rect x="1" y="1" width="{width-2}" height="{height-2}" rx="24" fill="url(#{name}-bg)" stroke="url(#{name}-edge)" stroke-width="2"/>
-    <path d="M24 2h90" stroke="#4ff4da" stroke-width="2" stroke-linecap="round"/>"""
-
-
 def frame(name, width, height):
-    if name == "recent-activity":
-        return recent_activity_frame(name, width, height)
     return (f'<rect x=".5" y=".5" width="{width-1}" height="{height-1}" '
             'rx="9" fill="#111923" stroke="#334154"/>')
 
@@ -66,8 +50,7 @@ def svg_markup(name, title, width, height, body):
     return (f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" role="img">'
             f'<title>{escape(title)}</title>{frame(name, width, height)}'
             '<g font-family="system-ui,sans-serif">'
-            + (label(28, 43, title, 23) if name == "recent-activity"
-               else label(20, 28, title, 17)) + body + '</g></svg>')
+            + label(20, 28, title, 17) + body + '</g></svg>')
 
 
 def svg(name, title, width, height, body):
@@ -91,20 +74,15 @@ def contributions(days):
 
 def panel(name, title, values, width=410, height=124):
     body = ""
-    if name == "trophy":
-        for index, (value, caption) in enumerate(values):
-            x, y = 20 + 190 * (index % 2), 55 + 39 * (index // 2)
-            body += label(x, y, value, 16, GOLD) + label(x, y + 17, caption, 13, "#bed3ee")
-    else:
-        step = (width - 40) / len(values)
-        for index, (value, caption) in enumerate(values):
-            x = round(20 + step * index)
-            color = [BLUE, "#43f2da", GOLD][index]
-            body += label(x, 70, value, 24, color) + label(x, 91, caption, 13, "#bed3ee")
+    step = (width - 40) / len(values)
+    for index, (value, caption) in enumerate(values):
+        x = round(20 + step * index)
+        color = [BLUE, "#43f2da", GOLD][index]
+        body += label(x, 70, value, 24, color) + label(x, 91, caption, 13, "#bed3ee")
     svg(name, title, width, height, body)
 
 
-def dashboard(days, total, current, longest, repos, stars, trophies, language_summary):
+def dashboard(days, total, current, longest, repos, stars, language_summary):
     grid = []
     first = days[0][0]
     for day, count in days:
@@ -137,8 +115,7 @@ def dashboard(days, total, current, longest, repos, stars, trophies, language_su
         + '<path d="M459 121H820" stroke="#334154"/>'
         + f'<polyline points="{line}" fill="none" stroke="{BLUE}" stroke-width="1.65" stroke-linejoin="round"/>'
         + markers
-        + label(20, 153, "Kilometre taşları · " + " / ".join(value for value, _ in trophies), 12, "#bed3ee")
-        + label(459, 153, "Diller · " + language_summary, 12, "#bed3ee")
+        + label(20, 153, "Diller · " + language_summary, 12, "#bed3ee")
     )
     artwork = (
         '<svg xmlns="http://www.w3.org/2000/svg" width="840" height="167" viewBox="0 0 840 167" role="img">'
@@ -178,42 +155,6 @@ def languages(repos):
     return " / ".join(f"{name[:20]} %{100 * count / total:.0f}" for name, count in top[:2])
 
 
-def recent_activity(events):
-    entries = []
-    seen = set()
-    names = {"PushEvent": "Kod güncellendi", "PullRequestEvent": "Pull request",
-             "IssuesEvent": "Issue", "CreateEvent": "Dal veya depo oluşturuldu",
-             "ReleaseEvent": "Sürüm", "WatchEvent": "Yıldız verildi",
-             "ForkEvent": "Depo çatallandı", "IssueCommentEvent": "Yorum",
-             "PullRequestReviewEvent": "Kod incelemesi", "DeleteEvent": "Dal veya etiket silindi"}
-    for event in events:
-        repo = event["repo"]["name"]
-        action = names.get(event["type"])
-        day = event["created_at"][:10]
-        key = (day, repo, action)
-        if not action or key in seen:
-            continue
-        seen.add(key)
-        entries.append(key)
-        if len(entries) == 5:
-            break
-    if not entries:
-        svg("recent-activity", "Son GitHub aktiviteleri", WIDTH, 125,
-            label(28, 86, "Yakın tarihli herkese açık etkinlik bulunamadı.", 16, "#bed3ee"))
-        return
-    body = f'<path d="M46 94V{94 + (len(entries)-1)*64}" stroke="#3683aa" stroke-width="2"/>'
-    for index, (day, repo, action) in enumerate(entries):
-        position = 94 + index * 64
-        color = "#43f2da" if index == 0 else BLUE
-        body += (f'<circle cx="46" cy="{position}" r="8" fill="#10233e" stroke="{color}" stroke-width="2"/>'
-                 f'<circle cx="46" cy="{position}" r="3" fill="{color}"/>'
-                 f'<rect x="70" y="{position-22}" width="735" height="52" rx="13" fill="#102a47" stroke="#264c72"/>'
-                 + label(89, position, action, 16)
-                 + label(89, position + 20, repo[:69], 13, "#aac6e6")
-                 + label(700, position + 5, date.fromisoformat(day).strftime("%d.%m.%Y"), 13, color))
-    svg("recent-activity", "Son GitHub aktiviteleri", WIDTH, 146 + (len(entries)-1)*64, body)
-
-
 def main():
     root = f"https://api.github.com/users/{USER}"
     days = calendar(fetch(f"https://github.com/users/{USER}/contributions"))
@@ -223,26 +164,14 @@ def main():
         repos.extend(batch)
         if len(batch) < 100:
             break
-    events = json.loads(fetch(f"{root}/events/public?per_page=30"))
     contributions_total, current, longest = contributions(days)
     stars = sum(repo["stargazers_count"] for repo in repos)
     panel("stats", "GitHub istatistikleri", [
         (contributions_total, "Yıllık katkı"), (len(repos), "Açık depo"), (stars, "Yıldız")])
     panel("streak", "Katkı serisi · Son 1 yıl", [
         (f"{current} gün", "Güncel seri"), (f"{longest} gün", "En uzun seri")])
-    active_days = sum(count > 0 for _, count in days)
-    trophies = [(f"{threshold}+ {unit}", caption) for threshold, actual, unit, caption in [
-        (5, contributions_total, "katkı", "İlk adımlar"),
-        (50, contributions_total, "katkı", "Katkı kilometre taşı"),
-        (10, active_days, "aktif gün", "Düzenli katkı"),
-        (3, longest, "günlük seri", "Art arda katkı"),
-    ] if actual >= threshold]
-    panel("trophy", "Trophy · Kilometre taşları",
-          trophies or [("—", "Henüz ödül kazanılmadı")])
     language_summary = languages(repos)
-    dashboard(days, contributions_total, current, longest, len(repos), stars,
-              trophies or [("—", "")], language_summary)
-    recent_activity(events)
+    dashboard(days, contributions_total, current, longest, len(repos), stars, language_summary)
 
 
 if __name__ == "__main__":
