@@ -1,11 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="410" height="190" viewBox="0 0 410 190" role="img"><title>Dil dağılımı</title>
-    <defs>
-      <linearGradient id="languages-bg" x2="0.92" y2="1">
-        <stop stop-color="#162e55"/><stop offset=".48" stop-color="#09182e"/><stop offset="1" stop-color="#10233e"/>
-      </linearGradient>
-      <linearGradient id="languages-edge" x2="1" y2=".8">
-        <stop stop-color="#39b7ff"/><stop offset=".6" stop-color="#28456b"/><stop offset="1" stop-color="#4ff4da"/>
-      </linearGradient>
-    </defs>
-    <rect x="1" y="1" width="408" height="188" rx="24" fill="url(#languages-bg)" stroke="url(#languages-edge)" stroke-width="2"/>
-    <path d="M24 2h90" stroke="#4ff4da" stroke-width="2" stroke-linecap="round"/><g font-family="system-ui,sans-serif"><text x="28" y="43" font-size="23" fill="#e6f2ff">Dil dağılımı</text><text x="28" y="104" font-size="20" fill="#49c8ff">Henüz ölçülebilir dil verisi yok.</text><text x="28" y="136" font-size="14" fill="#bed3ee">Kaynak: herkese açık, fork olmayan depolar</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="410" height="124" viewBox="0 0 410 124" role="img"><title>Dil dağılımı</title><rect x=".5" y=".5" width="409" height="123" rx="9" fill="#111923" stroke="#334154"/><g font-family="system-ui,sans-serif"><text x="20" y="28" font-size="17" fill="#e6f2ff">Dil dağılımı</text><text x="20" y="64" font-size="16" fill="#bed3ee">Henüz ölçülebilir dil verisi yok.</text><text x="20" y="87" font-size="14" fill="#bed3ee">Kaynak: herkese açık, fork olmayan depolar</text></g></svg>
