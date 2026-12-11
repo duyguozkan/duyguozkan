@@ -79,22 +79,22 @@ I’m a Computer Programming student. I build mobile apps with Flutter and APIs 
 
 ## GitHub katkılarım
 
-[![3D katkı takvimi](assets/profile/contributions-3d.svg)](https://github.com/duyguozkan#contribution-activity)
-![Son 30 günün aktivite grafiği](assets/profile/activity.svg)
+<a href="https://github.com/duyguozkan#contribution-activity"><img width="100%" alt="3D katkı takvimi" src="assets/profile/contributions-3d.svg"></a>
+<img width="100%" alt="Son 30 günün aktivite grafiği" src="assets/profile/activity.svg">
 
 <details>
 <summary><strong>İstatistikler, katkı serisi, Trophy ve dil dağılımı</strong></summary>
 
-![GitHub istatistikleri](assets/profile/stats.svg)
-![Güncel ve en uzun katkı serileri](assets/profile/streak.svg)
-![Katkılardan hesaplanan Trophy kilometre taşları](assets/profile/trophy.svg)
-![Herkese açık, fork olmayan depolarda kod boyutuna göre programlama dili dağılımı](assets/profile/languages.svg)
+<img width="100%" alt="GitHub istatistikleri" src="assets/profile/stats.svg">
+<img width="100%" alt="Güncel ve en uzun katkı serileri" src="assets/profile/streak.svg">
+<img width="100%" alt="Katkılardan hesaplanan Trophy kilometre taşları" src="assets/profile/trophy.svg">
+<img width="100%" alt="Herkese açık, fork olmayan depolarda kod boyutuna göre programlama dili dağılımı" src="assets/profile/languages.svg">
 
 [GitHub başarımlarını gör](https://github.com/duyguozkan?tab=achievements)
 
 </details>
 
-[![Son herkese açık GitHub aktiviteleri](assets/profile/recent-activity.svg)](https://github.com/duyguozkan#contribution-activity)
+<a href="https://github.com/duyguozkan#contribution-activity"><img width="100%" alt="Son herkese açık GitHub aktiviteleri" src="assets/profile/recent-activity.svg"></a>
 
 ![Profil görüntülenme sayacı](https://komarev.com/ghpvc/?username=duyguozkan&label=Profil%20g%C3%B6r%C3%BCnt%C3%BClenmesi&color=168ccc&style=flat-square)
 
