@@ -80,11 +80,7 @@ I’m a Computer Programming student. I build mobile apps with Flutter and APIs 
 
 ## GitHub katkılarım
 
-<a href="https://github.com/duyguozkan#contribution-activity"><img width="100%" alt="3D katkı takvimi, günlük katkıların bir yıllık görünümü" src="assets/profile/contributions-3d.svg"></a>
-
-<img width="100%" alt="Günlük katkıları gösteren son 30 günün çizgi grafiği" src="assets/profile/activity.svg">
-
-<img width="100%" alt="GitHub istatistikleri, güncel ve en uzun seri, Trophy kilometre taşları ve herkese açık depoların dil dağılımı" src="assets/profile/dashboard.svg">
+<a href="https://github.com/duyguozkan#contribution-activity"><img width="100%" alt="GitHub katkı takvimi, son 30 günün aktivite grafiği, istatistikler, katkı serisi, kilometre taşları ve dil özeti" src="assets/profile/dashboard.svg"></a>
 
 [GitHub başarımlarını gör](https://github.com/duyguozkan?tab=achievements)
 
