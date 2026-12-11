@@ -1,13 +1,13 @@
 <p align="center">
-  <img width="100%" alt="Duygu Özkan · Flutter · Python · FastAPI · BugünNereye" src="profile-banner.webp">
+  <img width="100%" alt="Duygu Özkan · BugünNereye" src="profile-banner.webp">
 </p>
 
 <p align="center">
-  <img width="650" alt="Flutter ile mobil uygulama, Python ve FastAPI ile API geliştirme, BugünNereye proje liderliği ve oyun tasarımı" src="https://readme-typing-svg.demolab.com/?font=Share+Tech+Mono&amp;size=18&amp;duration=2200&amp;pause=1300&amp;color=49C8FF&amp;center=true&amp;vCenter=true&amp;width=650&amp;height=38&amp;lines=Flutter%20ile%20mobil%20uygulama;Python%20ve%20FastAPI%20ile%20API%20geli%C5%9Ftirme;Bug%C3%BCnNereye%20%C2%B7%20Proje%20liderli%C4%9Fi%20ve%20oyun%20tasar%C4%B1m%C4%B1">
+  <img width="650" alt="Flutter ile mobil uygulama, Go ve PostgreSQL, BugünNereye proje liderliği ve oyun tasarımı" src="https://readme-typing-svg.demolab.com/?font=Share+Tech+Mono&amp;size=18&amp;duration=2200&amp;pause=1300&amp;color=49C8FF&amp;center=true&amp;vCenter=true&amp;width=650&amp;height=38&amp;lines=Flutter%20ile%20mobil%20uygulama;Go%20ve%20PostgreSQL;Bug%C3%BCnNereye%20%C2%B7%20Proje%20liderli%C4%9Fi%20ve%20oyun%20tasar%C4%B1m%C4%B1">
 </p>
 
 <p align="center">
-  Bilgisayar Programcılığı öğrencisiyim. Flutter ile mobil uygulamalar, Python ve FastAPI ile API’ler geliştiriyorum. <strong>BugünNereye</strong> projesinde ekibi ve geliştirme sürecini koordine ediyorum.
+  Bilgisayar Programcılığı öğrencisiyim. Flutter tabanlı Android uygulaması <strong>BugünNereye</strong> projesinde ekibi, arayüz çalışmalarını ve geliştirme sürecini koordine ediyorum.
 </p>
 
 <p align="center">
@@ -34,8 +34,8 @@
         <strong>KAOS</strong> · Arkadaşlarınla mesajlaş
       </p>
       <p><strong>Rolüm</strong> · Proje liderliği, mobil arayüz tasarımı ve Android yayın süreci<br>
-      <strong>Teknoloji</strong> · Flutter, Dart, Python ve FastAPI</p>
-      <p><a href="https://bugunnereye.meccode.com"><strong>Uygulamayı keşfet ↗</strong></a> · <a href="https://github.com/duyguozkan/bugunnereye-tanitim">Ekranlar ve proje ekibi ↗</a></p>
+      <strong>Teknoloji</strong> · Flutter / Dart · Go · PostgreSQL / PostGIS</p>
+      <p><a href="https://bugunnereye.meccode.com"><strong>Uygulamayı keşfet ↗</strong></a> · <a href="https://github.com/duyguozkan/bugunnereye-tanitim">Ekranlar ve proje ekibi ↗</a> · <a href="https://github.com/duyguozkan/bugunnereye">Ana proje deposu (erişim gerekli)</a></p>
     </td>
   </tr>
 </table>
@@ -56,8 +56,8 @@
 <img alt="Dart" src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&amp;logo=dart&amp;logoColor=white">
 
 **Sunucu ve veri**  
-<img alt="Python" src="https://img.shields.io/badge/Python-306998?style=for-the-badge&amp;logo=python&amp;logoColor=white">
-<img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-007D73?style=for-the-badge&amp;logo=fastapi&amp;logoColor=white">  
+<img alt="Go" src="https://img.shields.io/badge/Go-007D9C?style=for-the-badge&amp;logo=go&amp;logoColor=white">
+<img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&amp;logo=postgresql&amp;logoColor=white">  
 <a href="https://www.openapis.org/"><img width="72" height="72" alt="OpenAPI" src="assets/profile/openapi.svg"></a>
 <img width="72" height="72" alt="SQL" src="assets/profile/sql.svg">
 
@@ -69,7 +69,7 @@
 <details>
 <summary><strong>English profile</strong></summary>
 
-I’m a Computer Programming student. I build mobile apps with Flutter and APIs with Python and FastAPI. I lead the development of [BugünNereye](https://bugunnereye.meccode.com), an Android app for discovering local places, sharing discoveries and completing team challenges.
+I’m a Computer Programming student. I lead the development of [BugünNereye](https://bugunnereye.meccode.com), an Android app for discovering local places, sharing discoveries and completing team challenges. The app uses Flutter with a Go backend and PostgreSQL.
 
 </details>
 
