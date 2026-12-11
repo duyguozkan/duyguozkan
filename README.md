@@ -20,19 +20,22 @@
 
 <table>
   <tr>
-    <td width="39%" align="center" valign="top">
-      <img src="bugunnereye-demo.gif" width="226" alt="BugünNereye ekran önizlemesi: Ana sayfa, FİRAR ve KOMBO"><br>
-      <sub>Ana sayfa → FİRAR → KOMBO</sub>
+    <td width="35%" align="center" valign="top">
+      <img src="bugunnereye-demo.gif" width="226" alt="BugünNereye Android uygulamasının demosu: Ana sayfa, FİRAR haritası ve KOMBO ekip görevleri"><br>
+      <sub>Ana sayfa · FİRAR · KOMBO</sub>
     </td>
-    <td width="61%" valign="top">
-      <p>Şehirde yeni yerler keşfetmeyi, keşifleri paylaşmayı ve arkadaşlarla ekip görevlerine katılmayı bir araya getiren bir Android uygulaması.</p>
-      <p><strong>Uygulama içinden</strong></p>
-      <ul>
-        <li><strong>FİRAR</strong> · Haritada yakın yerleri keşfet</li>
-        <li><strong>KOMBO</strong> · Ekip kur ve ortak görevleri tamamla</li>
-        <li><strong>HERO X</strong> · Şehir görevlerine katıl ve puan kazan</li>
-        <li><strong>KAOS</strong> · Arkadaşlarınla mesajlaş</li>
-      </ul>
+    <td width="65%" valign="top">
+      <h3>Şehrini keşfet, ekibini kur.</h3>
+      <p>BugünNereye, yakınındaki yerleri keşfedip paylaşabileceğin ve arkadaşlarınla şehir görevlerine katılabileceğin bir Android uygulaması.</p>
+      <p>
+        <strong>FİRAR</strong> · Yakınındaki yerleri haritada keşfet<br>
+        <strong>KOMBO</strong> · Ekip kur, ortak görevleri tamamla<br>
+        <strong>HERO X</strong> · Şehir görevlerine katıl, puan kazan<br>
+        <strong>KAOS</strong> · Arkadaşlarınla mesajlaş
+      </p>
+      <p><strong>Rolüm</strong> · Proje liderliği, mobil arayüz tasarımı ve Android yayın süreci<br>
+      <strong>Teknoloji</strong> · Flutter, Dart, Python ve FastAPI</p>
+      <p><a href="https://bugunnereye.meccode.com"><strong>Uygulamayı keşfet ↗</strong></a> · <a href="https://github.com/duyguozkan/bugunnereye">Proje deposu ↗</a></p>
     </td>
   </tr>
 </table>
