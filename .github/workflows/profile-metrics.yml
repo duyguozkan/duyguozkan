@@ -1,0 +1,40 @@
+name: Profil grafikleri
+
+on:
+  schedule:
+    - cron: '27 3 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/scripts/profile_metrics.py'
+      - '.github/workflows/profile-metrics.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-metrics
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+      - name: SVG panellerini yenile
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 .github/scripts/profile_metrics.py
+      - name: Güncel grafikleri kaydet
+        run: |
+          git add -- assets/profile/
+          if git diff --cached --quiet; then
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Profil grafiklerini güncelle'
+          git pull --rebase origin main
+          git push origin HEAD:main

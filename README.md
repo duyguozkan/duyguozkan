@@ -13,7 +13,7 @@
 <p align="center">
   <a href="https://bugunnereye.meccode.com"><img alt="BugünNereye uygulamasını keşfet" src="https://img.shields.io/badge/BUG%C3%9CNNEREYE-UYGULAMAYI%20KE%C5%9EFET-FFC857?style=for-the-badge&amp;labelColor=101D34&amp;logo=android&amp;logoColor=white"></a>
   <a href="https://github.com/duyguozkan/bugunnereye"><img alt="BugünNereye GitHub deposu" src="https://img.shields.io/badge/GITHUB-PROJE%20DEPOSU-168CCC?style=for-the-badge&amp;labelColor=101D34&amp;logo=github&amp;logoColor=white"></a>
-  <a href="https://www.linkedin.com/in/duygu-%C3%B6zkan1890"><img alt="Duygu Özkan LinkedIn profili" src="https://img.shields.io/badge/LinkedIn-PROF%C4%B0L-0A66C2?style=for-the-badge&amp;labelColor=101D34"></a>
+  <a href="https://www.linkedin.com/in/duyguozkan-/"><img alt="Duygu Özkan LinkedIn profili" src="https://img.shields.io/badge/LinkedIn-PROF%C4%B0L-0A66C2?style=for-the-badge&amp;labelColor=101D34"></a>
 </p>
 
 ## Öne çıkan proje · BugünNereye
@@ -55,3 +55,56 @@
   <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-007D73?style=for-the-badge&amp;logo=fastapi&amp;logoColor=white">
   <img alt="GitHub" src="https://img.shields.io/badge/GitHub-24292F?style=for-the-badge&amp;logo=github&amp;logoColor=white">
 </p>
+
+**Geliştirme ve otomasyon**
+
+![Git](https://img.shields.io/badge/Git-101D34?style=for-the-badge&logo=git&logoColor=FFC857)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-101D34?style=for-the-badge&logo=githubactions&logoColor=49C8FF)
+
+**API ve veri**
+
+![OpenAPI](https://img.shields.io/badge/OpenAPI-101D34?style=for-the-badge&logo=openapiinitiative&logoColor=49C8FF)
+![SQL](https://img.shields.io/badge/SQL-101D34?style=for-the-badge)
+
+## Çalışma alanlarım
+
+<img width="100%" src="assets/profile/focus.svg" alt="Mobil geliştirme: Flutter ve Dart. API geliştirme: Python, FastAPI ve SQL. Proje koordinasyonu: iş bölümü ve Android testleri.">
+
+<details>
+<summary><strong>English profile</strong></summary>
+
+I’m a Computer Programming student. I build mobile apps with Flutter and APIs with Python and FastAPI. I lead the development of [BugünNereye](https://bugunnereye.meccode.com), an Android app for discovering local places, sharing discoveries and completing team challenges.
+
+</details>
+
+## GitHub katkılarım
+
+[![3D katkı takvimi](assets/profile/contributions-3d.svg)](https://github.com/duyguozkan#contribution-activity)
+![Son 30 günün aktivite grafiği](assets/profile/activity.svg)
+
+<details>
+<summary><strong>İstatistikler, katkı serisi, Trophy ve dil dağılımı</strong></summary>
+
+![GitHub istatistikleri](assets/profile/stats.svg)
+![Güncel ve en uzun katkı serileri](assets/profile/streak.svg)
+![Katkılardan hesaplanan Trophy kilometre taşları](assets/profile/trophy.svg)
+![Herkese açık, fork olmayan depolarda kod boyutuna göre programlama dili dağılımı](assets/profile/languages.svg)
+
+[GitHub başarımlarını gör](https://github.com/duyguozkan?tab=achievements)
+
+</details>
+
+[![Son herkese açık GitHub aktiviteleri](assets/profile/recent-activity.svg)](https://github.com/duyguozkan#contribution-activity)
+
+![Profil görüntülenme sayacı](https://komarev.com/ghpvc/?username=duyguozkan&label=Profil%20g%C3%B6r%C3%BCnt%C3%BClenmesi&color=168ccc&style=flat-square)
+
+## BTK Akademi sertifikalarım
+
+| Eğitim | Kurum |
+| --- | --- |
+| Flutter ile Mobil Uygulama Geliştirme | BTK Akademi |
+| Sistem Mühendisliği | BTK Akademi |
+| Çevik Proje Yönetimi | BTK Akademi |
+| Proje Yönetimi | BTK Akademi |
+| Bilgi Teknolojilerine Giriş | BTK Akademi |
+| A1 Seviye İngilizce | BTK Akademi |
