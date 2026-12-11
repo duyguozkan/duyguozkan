@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="32" viewBox="0 0 840 32" role="img"><title>Bölüm ayırıcı</title><defs>
+<linearGradient id="rail"><stop stop-color="#0d1c35"/><stop offset=".5" stop-color="#3dabef"/><stop offset="1" stop-color="#0d1c35"/></linearGradient>
+<linearGradient id="spark"><stop stop-color="#43f2da" stop-opacity="0"/><stop offset=".5" stop-color="#43f2da"/><stop offset=".8" stop-color="#ffc857"/><stop offset="1" stop-color="#ffc857" stop-opacity="0"/></linearGradient>
+</defs><g font-family="system-ui,sans-serif">
+<style>
+  .spark {animation: glide 6s ease-in-out infinite alternate}
+  @keyframes glide {from {transform: translateX(0)} to {transform: translateX(684px)}}
+  @media (prefers-reduced-motion: reduce) {.spark {animation: none; transform: translateX(340px)}}
+</style>
+<path d="M8 16H832" stroke="url(#rail)" stroke-width="2"/>
+<path d="m420 7 9 9-9 9-9-9z" fill="#122848" stroke="#ffc857"/>
+<rect class="spark" x="8" y="14" width="140" height="4" rx="2" fill="url(#spark)"/>
+</g></svg>

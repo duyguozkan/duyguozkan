@@ -56,19 +56,18 @@
   <img alt="GitHub" src="https://img.shields.io/badge/GitHub-24292F?style=for-the-badge&amp;logo=github&amp;logoColor=white">
 </p>
 
-**Geliştirme ve otomasyon**
+<p align="center">
+  <a href="https://git-scm.com/"><img width="72" height="72" alt="Git" src="https://skillicons.dev/icons?i=git"></a>
+  <a href="https://github.com/features/actions"><img width="72" height="72" alt="GitHub Actions" src="https://skillicons.dev/icons?i=githubactions"></a>
+  <a href="https://www.openapis.org/"><img width="72" height="72" alt="OpenAPI" src="assets/profile/openapi.svg"></a>
+  <img width="72" height="72" alt="SQL" src="assets/profile/sql.svg">
+</p>
 
-![Git](https://img.shields.io/badge/Git-101D34?style=for-the-badge&logo=git&logoColor=FFC857)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-101D34?style=for-the-badge&logo=githubactions&logoColor=49C8FF)
-
-**API ve veri**
-
-![OpenAPI](https://img.shields.io/badge/OpenAPI-101D34?style=for-the-badge&logo=openapiinitiative&logoColor=49C8FF)
-![SQL](https://img.shields.io/badge/SQL-101D34?style=for-the-badge)
+<img width="100%" src="assets/profile/divider.svg" alt="">
 
 ## Çalışma alanlarım
 
-<img width="100%" src="assets/profile/focus.svg" alt="Mobil geliştirme: Flutter ve Dart. API geliştirme: Python, FastAPI ve SQL. Proje koordinasyonu: iş bölümü ve Android testleri.">
+<img width="100%" src="assets/profile/focus.svg" alt="Mobil geliştirme · Flutter ve Dart. API ve veri · Python, FastAPI ve SQL. Proje koordinasyonu · BugünNereye.">
 
 <details>
 <summary><strong>English profile</strong></summary>
@@ -77,34 +76,26 @@ I’m a Computer Programming student. I build mobile apps with Flutter and APIs 
 
 </details>
 
+<img width="100%" src="assets/profile/divider.svg" alt="">
+
 ## GitHub katkılarım
 
-<a href="https://github.com/duyguozkan#contribution-activity"><img width="100%" alt="3D katkı takvimi" src="assets/profile/contributions-3d.svg"></a>
-<img width="100%" alt="Son 30 günün aktivite grafiği" src="assets/profile/activity.svg">
+<a href="https://github.com/duyguozkan#contribution-activity"><img width="100%" alt="3D katkı takvimi, günlük katkıların bir yıllık görünümü" src="assets/profile/contributions-3d.svg"></a>
 
-<details>
-<summary><strong>İstatistikler, katkı serisi, Trophy ve dil dağılımı</strong></summary>
+<img width="100%" alt="Günlük katkıları gösteren son 30 günün çizgi grafiği" src="assets/profile/activity.svg">
 
-<img width="100%" alt="GitHub istatistikleri" src="assets/profile/stats.svg">
-<img width="100%" alt="Güncel ve en uzun katkı serileri" src="assets/profile/streak.svg">
-<img width="100%" alt="Katkılardan hesaplanan Trophy kilometre taşları" src="assets/profile/trophy.svg">
-<img width="100%" alt="Herkese açık, fork olmayan depolarda kod boyutuna göre programlama dili dağılımı" src="assets/profile/languages.svg">
+<img width="100%" alt="GitHub istatistikleri, güncel ve en uzun seri, Trophy kilometre taşları ve herkese açık depoların dil dağılımı" src="assets/profile/dashboard.svg">
 
 [GitHub başarımlarını gör](https://github.com/duyguozkan?tab=achievements)
 
-</details>
+<a href="https://github.com/duyguozkan#contribution-activity"><img width="100%" alt="Son herkese açık GitHub aktivitelerinin zaman çizelgesi" src="assets/profile/recent-activity.svg"></a>
 
-<a href="https://github.com/duyguozkan#contribution-activity"><img width="100%" alt="Son herkese açık GitHub aktiviteleri" src="assets/profile/recent-activity.svg"></a>
+<p align="center">
+  <img width="270" alt="Profil görüntülenme sayacı" src="https://komarev.com/ghpvc/?username=duyguozkan&amp;label=Profil%20g%C3%B6r%C3%BCnt%C3%BClenmesi&amp;color=168ccc&amp;style=for-the-badge">
+</p>
 
-![Profil görüntülenme sayacı](https://komarev.com/ghpvc/?username=duyguozkan&label=Profil%20g%C3%B6r%C3%BCnt%C3%BClenmesi&color=168ccc&style=flat-square)
+<img width="100%" src="assets/profile/divider.svg" alt="">
 
 ## BTK Akademi sertifikalarım
 
-| Eğitim | Kurum |
-| --- | --- |
-| Flutter ile Mobil Uygulama Geliştirme | BTK Akademi |
-| Sistem Mühendisliği | BTK Akademi |
-| Çevik Proje Yönetimi | BTK Akademi |
-| Proje Yönetimi | BTK Akademi |
-| Bilgi Teknolojilerine Giriş | BTK Akademi |
-| A1 Seviye İngilizce | BTK Akademi |
+<img width="100%" src="assets/profile/certificates.svg" alt="BTK Akademi sertifikaları · Flutter ile Mobil Uygulama Geliştirme, Sistem Mühendisliği, Çevik Proje Yönetimi, Proje Yönetimi, Bilgi Teknolojilerine Giriş ve A1 Seviye İngilizce.">

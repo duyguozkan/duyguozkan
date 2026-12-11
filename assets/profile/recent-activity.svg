@@ -1,1 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 95" role="img"><title>Son herkese açık GitHub aktiviteleri</title><rect x="1" y="1" width="838" height="93" rx="16" fill="#101d34" stroke="#245782"/><g font-family="system-ui,sans-serif"><text x="24" y="34" font-size="20" fill="#49c8ff">Son herkese açık GitHub aktiviteleri</text><text x="24" y="69" font-size="14" fill="#e6f2ff">2026-12-08  ·  Kod güncellendi  ·  duyguozkan/duyguozkan</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="146" viewBox="0 0 840 146" role="img"><title>Son GitHub aktiviteleri</title>
+    <defs>
+      <linearGradient id="recent-activity-bg" x2="0.92" y2="1">
+        <stop stop-color="#162e55"/><stop offset=".48" stop-color="#09182e"/><stop offset="1" stop-color="#10233e"/>
+      </linearGradient>
+      <linearGradient id="recent-activity-edge" x2="1" y2=".8">
+        <stop stop-color="#39b7ff"/><stop offset=".6" stop-color="#28456b"/><stop offset="1" stop-color="#4ff4da"/>
+      </linearGradient>
+    </defs>
+    <rect x="1" y="1" width="838" height="144" rx="24" fill="url(#recent-activity-bg)" stroke="url(#recent-activity-edge)" stroke-width="2"/>
+    <path d="M24 2h90" stroke="#4ff4da" stroke-width="2" stroke-linecap="round"/><g font-family="system-ui,sans-serif"><text x="28" y="43" font-size="23" fill="#e6f2ff">Son GitHub aktiviteleri</text><path d="M46 94V94" stroke="#3683aa" stroke-width="2"/><circle cx="46" cy="94" r="8" fill="#10233e" stroke="#43f2da" stroke-width="2"/><circle cx="46" cy="94" r="3" fill="#43f2da"/><rect x="70" y="72" width="735" height="52" rx="13" fill="#102a47" stroke="#264c72"/><text x="89" y="94" font-size="16" fill="#e6f2ff">Kod güncellendi</text><text x="89" y="114" font-size="13" fill="#aac6e6">duyguozkan/duyguozkan</text><text x="700" y="99" font-size="13" fill="#43f2da">08.12.2026</text></g></svg>

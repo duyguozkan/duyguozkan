@@ -1,1 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 129" role="img"><title>GitHub istatistikleri</title><rect x="1" y="1" width="838" height="127" rx="16" fill="#101d34" stroke="#245782"/><g font-family="system-ui,sans-serif"><text x="24" y="34" font-size="20" fill="#49c8ff">GitHub istatistikleri</text><text x="24" y="79" font-size="24" fill="#ffc857">10</text><text x="24" y="106" font-size="13" fill="#e6f2ff">Son 1 yıldaki katkı</text><text x="288" y="79" font-size="24" fill="#ffc857">1</text><text x="288" y="106" font-size="13" fill="#e6f2ff">Herkese açık depo</text><text x="552" y="79" font-size="24" fill="#ffc857">0</text><text x="552" y="106" font-size="13" fill="#e6f2ff">Alınan yıldız</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="410" height="190" viewBox="0 0 410 190" role="img"><title>GitHub istatistikleri</title>
+    <defs>
+      <linearGradient id="stats-bg" x2="0.92" y2="1">
+        <stop stop-color="#162e55"/><stop offset=".48" stop-color="#09182e"/><stop offset="1" stop-color="#10233e"/>
+      </linearGradient>
+      <linearGradient id="stats-edge" x2="1" y2=".8">
+        <stop stop-color="#39b7ff"/><stop offset=".6" stop-color="#28456b"/><stop offset="1" stop-color="#4ff4da"/>
+      </linearGradient>
+    </defs>
+    <rect x="1" y="1" width="408" height="188" rx="24" fill="url(#stats-bg)" stroke="url(#stats-edge)" stroke-width="2"/>
+    <path d="M24 2h90" stroke="#4ff4da" stroke-width="2" stroke-linecap="round"/><g font-family="system-ui,sans-serif"><text x="28" y="43" font-size="23" fill="#e6f2ff">GitHub istatistikleri</text><path d="M28 71h22" stroke="#49c8ff" stroke-width="3" stroke-linecap="round"/><text x="28" y="116" font-size="32" fill="#49c8ff">11</text><text x="28" y="147" font-size="13" fill="#bed3ee">Yıllık katkı</text><path d="M151 71h22" stroke="#43f2da" stroke-width="3" stroke-linecap="round"/><text x="151" y="116" font-size="32" fill="#43f2da">1</text><text x="151" y="147" font-size="13" fill="#bed3ee">Açık depo</text><path d="M275 71h22" stroke="#ffc857" stroke-width="3" stroke-linecap="round"/><text x="275" y="116" font-size="32" fill="#ffc857">0</text><text x="275" y="147" font-size="13" fill="#bed3ee">Yıldız</text></g></svg>
