@@ -66,12 +66,6 @@
 <a href="https://git-scm.com/"><img width="72" height="72" alt="Git" src="https://skillicons.dev/icons?i=git"></a>
 <a href="https://github.com/features/actions"><img width="72" height="72" alt="GitHub Actions" src="https://skillicons.dev/icons?i=githubactions"></a>
 
-<img width="100%" src="assets/profile/divider.svg" alt="">
-
-## Çalışma alanlarım
-
-<img width="100%" src="assets/profile/focus.svg" alt="Mobil geliştirme · Flutter ve Dart. API ve veri · Python, FastAPI ve SQL. Proje koordinasyonu · BugünNereye.">
-
 <details>
 <summary><strong>English profile</strong></summary>
 
@@ -83,15 +77,9 @@ I’m a Computer Programming student. I build mobile apps with Flutter and APIs 
 
 ## GitHub katkılarım
 
-<a href="https://github.com/duyguozkan#contribution-activity"><img width="100%" alt="GitHub katkı takvimi, son 30 günün aktivite grafiği, istatistikler, katkı serisi, kilometre taşları ve dil özeti" src="assets/profile/dashboard.svg"></a>
+<a href="https://github.com/duyguozkan#contribution-activity"><img width="100%" alt="GitHub katkı takvimi, son 30 günün aktivite grafiği, istatistikler, katkı serisi ve dil özeti" src="assets/profile/dashboard.svg"></a>
 
 [GitHub başarımlarını gör](https://github.com/duyguozkan?tab=achievements)
-
-<a href="https://github.com/duyguozkan#contribution-activity"><img width="100%" alt="Son herkese açık GitHub aktivitelerinin zaman çizelgesi" src="assets/profile/recent-activity.svg"></a>
-
-<p align="center">
-  <img width="270" alt="Profil görüntülenme sayacı" src="https://komarev.com/ghpvc/?username=duyguozkan&amp;label=Profil%20g%C3%B6r%C3%BCnt%C3%BClenmesi&amp;color=168ccc&amp;style=for-the-badge">
-</p>
 
 <img width="100%" src="assets/profile/divider.svg" alt="">
 
