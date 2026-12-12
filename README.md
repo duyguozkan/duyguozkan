@@ -113,4 +113,4 @@ Go ile bir API’nin mobil uygulamadan gelen istekleri nasıl işlediğini, Post
 
 ## İletişim
 
-<a href="https://www.linkedin.com/in/duyguozkan-/"><img src="assets/profile/linkedin.svg" width="218" alt="Duygu Özkan’ın LinkedIn profili"></a>
+<a href="https://www.linkedin.com/in/duyguozkan-/"><img src="assets/profile/linkedin.svg" align="middle" width="218" alt="Duygu Özkan’ın LinkedIn profili"></a> &nbsp; <a href="mailto:duyguozkan@meccode.com">duyguozkan@meccode.com</a>
