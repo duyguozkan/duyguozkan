@@ -18,7 +18,7 @@ Yozgat Bozok Üniversitesi’nde Bilgisayar Programcılığı ikinci sınıf ö�
 
 *Uygulamayı ilk kez açan biri ne yapacağını anlayacak mı?* Bir ekranı tasarlarken kendime en sık sorduğum soru bu.
 
-Arkadaşlarımla geliştirdiğimiz **BugünNereye** projesinde ekibe liderlik ediyorum. İş bölümünü birlikte planlıyoruz. Ben de tasarladığım ekranları ekibin geliştirdiği özelliklerle birleştirip Android cihazlarda deniyorum. BTK Akademi’de aldığım Flutter, proje yönetimi ve çevik proje yönetimi eğitimlerinde öğrendiklerimi burada uyguluyorum.
+Arkadaşlarımla geliştirdiğimiz **BugünNereye** projesinde ekibe liderlik ediyorum. Ekip içindeki görev dağılımını planlıyor ve geliştirme sürecini takip ediyorum. Tasarladığım ekranları ekibin geliştirdiği özelliklerle birleştirip Android cihazlarda deniyorum. BTK Akademi’de aldığım Flutter, proje yönetimi ve çevik proje yönetimi eğitimlerinde öğrendiklerimi burada uyguluyorum.
 
 Oyun tasarımında ise en çok oyuncuların aynı ipucundan nasıl farklı sonuçlar çıkarabileceği ilgimi çekiyor. Tasarladığım çok oyunculu **Malikâne Sakinleri** oyununu BugünNereye’nin **OYUN** bölümünde yayımladım.
 
@@ -27,7 +27,7 @@ Oyun tasarımında ise en çok oyuncuların aynı ipucundan nasıl farklı sonu�
 
 I’m a second-year Computer Programming student at Yozgat Bozok University. I build mobile interfaces with Flutter and Dart. When I design a screen, I often ask myself, *Will someone opening the app for the first time know what to do next?*
 
-I lead the team behind [BugünNereye](https://bugunnereye.meccode.com), an app I’m building with friends. We plan the work together. I connect the screens I design to the features my teammates build and test them on Android devices. Along the way, I’m learning how the app talks to the server and how it stores data.
+I lead the team behind [BugünNereye](https://bugunnereye.meccode.com), an app I’m building with friends. I assign tasks and track our progress. I connect the screens I design to the features my teammates build and test them on Android devices. Along the way, I’m learning how the app talks to the server and how it stores data.
 
 The project gives me a chance to apply what I learned in BTK Akademi’s courses on Flutter, project management and agile project management.
 
