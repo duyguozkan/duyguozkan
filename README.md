@@ -23,7 +23,7 @@ Arkadaşlarımla geliştirdiğimiz **BugünNereye** projesinde ekibe liderlik ed
 Oyun tasarımında ise en çok oyuncuların aynı ipucundan nasıl farklı sonuçlar çıkarabileceği ilgimi çekiyor. Tasarladığım çok oyunculu **Malikâne Sakinleri** oyununu BugünNereye’nin **OYUN** bölümünde yayımladım.
 
 <details>
-<summary style="color:#ffca45" color="#ffca45"><a name="english-profile"><img src="assets/profile/about-en.svg" width="190" height="30" align="middle" alt="About me in English"></a></summary>
+<summary><a name="english-profile"><img src="assets/profile/about-en.svg" width="190" height="30" align="middle" alt="About me in English"></a></summary>
 
 I’m a second-year Computer Programming student at Yozgat Bozok University. I build mobile interfaces with Flutter and Dart. When I design a screen, I often ask myself, *Will someone opening the app for the first time know what to do next?*
 
