@@ -60,6 +60,12 @@ What I enjoy most about game design is how different players can draw different 
   </tr>
 </table>
 
+## Malikâne Sakinleri · Gece Yarısı
+
+Blackwood Malikânesi’ndeki ipuçlarına ve Gece Konseyi’ne 12 saniyelik bir bakış. Oyun, BugünNereye’nin **OYUN** bölümünde.
+
+https://github.com/user-attachments/assets/cb71dbfe-ed0c-477e-93ec-6b460468639a
+
 ## BugünNereye’de üstlendiğim çalışmalar
 
 | Alan | Katkım |
