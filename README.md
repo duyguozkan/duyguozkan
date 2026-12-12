@@ -41,8 +41,8 @@ What I enjoy most about game design is how different players can draw different 
 <table>
   <tr>
     <td width="35%" align="center" valign="top">
-      <a href="https://github.com/duyguozkan/bugunnereye-tanitim#uygulamadan-ekranlar"><img src="bugunnereye-demo.gif" width="226" alt="BugünNereye Android uygulamasının demosu: Ana sayfa, FİRAR haritası ve KOMBO ekip görevleri"></a><br>
-      <sub>Ana sayfa · FİRAR · KOMBO</sub>
+      <a href="https://github.com/user-attachments/assets/4574dcd8-10d0-4ed7-aafa-17207f3d1194"><img src="https://github.com/user-attachments/assets/4574dcd8-10d0-4ed7-aafa-17207f3d1194" width="226" alt="BugünNereye’nin normal ve yılbaşı temalarında ana sayfa, FİRAR, KOMBO, Oyun Merkezi ve HERO X ekranları"></a><br>
+      <sub>4 normal · 4 yılbaşı ekranı</sub>
     </td>
     <td width="65%" valign="top">
       <h3>Şehrini keşfet, ekibini kur.</h3>
