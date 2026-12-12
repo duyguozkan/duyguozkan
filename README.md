@@ -14,20 +14,24 @@
 
 ## Hakkımda
 
-Yozgat Bozok Üniversitesi Bilgisayar Programcılığı ikinci sınıf öğrencisiyim. Özellikle mobil uygulamalara ve oyun tasarımına ilgi duyuyorum. Flutter ve Dart ile arayüzler geliştirirken bir uygulamanın sunucuyla nasıl iletişim kurduğunu ve verilerin nasıl saklandığını da öğreniyorum.
+Yozgat Bozok Üniversitesi’nde Bilgisayar Programcılığı ikinci sınıf öğrencisiyim. Flutter ve Dart ile mobil arayüzler geliştirirken uygulamanın sunucuyla nasıl iletişim kurduğunu ve verileri nasıl sakladığını da öğreniyorum.
 
-Ekip arkadaşlarımla birlikte geliştirdiğimiz **BugünNereye** projesinde ekip liderliğini üstlendim. İş bölümünü planlıyor, mobil arayüzleri tasarlıyor ve farklı modülleri bir araya getirip Android cihazlarda test ediyorum. Bu süreçte BTK Akademi’de tamamladığım Flutter ile Mobil Uygulama Geliştirme, Proje Yönetimi ve Çevik Proje Yönetimi eğitimlerinde öğrendiklerimi uygulama fırsatı buluyorum.
+*Uygulamayı ilk kez açan biri ne yapacağını anlayacak mı?* Bir ekranı tasarlarken kendime en sık sorduğum soru bu.
 
-Oyun tasarımında en çok hikâye kurgusu ve oyuncuların birbirleriyle nasıl etkileşim kuracağı üzerine düşünmekten keyif alıyorum. Tasarladığım çok oyunculu **Malikâne Sakinleri** oyununu BugünNereye’nin **OYUN** sayfasında yayımladım.
+Arkadaşlarımla geliştirdiğimiz **BugünNereye** projesinde ekibe liderlik ediyorum. İş bölümünü birlikte planlıyoruz. Ben de tasarladığım ekranları ekibin geliştirdiği özelliklerle birleştirip Android cihazlarda deniyorum. BTK Akademi’de aldığım Flutter, proje yönetimi ve çevik proje yönetimi eğitimlerinde öğrendiklerimi burada uyguluyorum.
+
+Oyun tasarımında ise en çok oyuncuların aynı ipucundan nasıl farklı sonuçlar çıkarabileceği ilgimi çekiyor. Tasarladığım çok oyunculu **Malikâne Sakinleri** oyununu BugünNereye’nin **OYUN** bölümünde yayımladım.
 
 <details>
-<summary><strong>About me in English</strong></summary>
+<summary><img src="assets/profile/about-en.svg" width="190" height="30" align="middle" alt="About me in English"></summary>
 
-I’m a second-year Computer Programming student at Yozgat Bozok University. I build mobile interfaces with Flutter and Dart, and I’m learning how apps communicate with a server and store data.
+I’m a second-year Computer Programming student at Yozgat Bozok University. I build mobile interfaces with Flutter and Dart. When I design a screen, I often ask myself, *Will someone opening the app for the first time know what to do next?*
 
-I lead the student team behind [BugünNereye](https://bugunnereye.meccode.com), an Android app for exploring the city with friends. I coordinate our work, design screens, bring the team’s features together and test them on Android devices. The project gives me a chance to put what I learned in BTK Akademi’s Flutter and project management courses into practice.
+I lead the team behind [BugünNereye](https://bugunnereye.meccode.com), an app I’m building with friends. We plan the work together. I connect the screens I design to the features my teammates build and test them on Android devices. Along the way, I’m learning how the app talks to the server and how it stores data.
 
-I’m also interested in how stories and player interactions shape a game. I designed *Malikâne Sakinleri*, a multiplayer game available in the app’s OYUN section.
+The project gives me a chance to apply what I learned in BTK Akademi’s courses on Flutter, project management and agile project management.
+
+What I enjoy most about game design is how different players can draw different conclusions from the same clue. I designed *Malikâne Sakinleri*, a multiplayer game I published in the app’s **OYUN** section.
 
 </details>
 
