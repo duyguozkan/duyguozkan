@@ -14,9 +14,11 @@
 
 ## Hakkımda
 
-Bilgisayar Programcılığı öğrencisiyim. Flutter ile Android uygulamaları geliştiriyorum. **BugünNereye** projesinde ekibin iş bölümünü ve geliştirme sürecini yönetiyor, mobil arayüz tasarımı ve Android testleri üzerinde çalışıyorum.
+Yozgat Bozok Üniversitesi Bilgisayar Programcılığı ikinci sınıf öğrencisiyim. Özellikle mobil uygulamalara ve oyun tasarımına ilgi duyuyorum. Flutter ve Dart ile arayüzler geliştirirken bir uygulamanın sunucuyla nasıl iletişim kurduğunu ve verilerin nasıl saklandığını da öğreniyorum.
 
-Tasarladığım **Malikâne Sakinleri** oyununu BugünNereye’nin **OYUN** sayfasında yayımladım.
+Ekip arkadaşlarımla birlikte geliştirdiğimiz **BugünNereye** projesinde ekip liderliğini üstlendim. İş bölümünü planlıyor, mobil arayüzleri tasarlıyor ve farklı modülleri bir araya getirip Android cihazlarda test ediyorum. Bu süreçte BTK Akademi’de tamamladığım Flutter ile Mobil Uygulama Geliştirme, Proje Yönetimi ve Çevik Proje Yönetimi eğitimlerinde öğrendiklerimi uygulama fırsatı buluyorum.
+
+Oyun tasarımında en çok hikâye kurgusu ve oyuncuların birbirleriyle nasıl etkileşim kuracağı üzerine düşünmekten keyif alıyorum. Tasarladığım çok oyunculu **Malikâne Sakinleri** oyununu BugünNereye’nin **OYUN** sayfasında yayımladım.
 
 ## Öne çıkan proje · BugünNereye
 
