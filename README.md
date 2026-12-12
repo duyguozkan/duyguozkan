@@ -60,6 +60,12 @@ What I enjoy most about game design is how different players can draw different 
   </tr>
 </table>
 
+## Malikâne Sakinleri · Mirasın İlk Gecesi
+
+Clara devir belgesini açtığında malikânedeki bütün saatler durdu. İlk ipucunu nerede ararsın?
+
+https://github.com/user-attachments/assets/decf30ad-effe-49c6-8b78-6d43e9a9e079
+
 ## BugünNereye’de üstlendiğim çalışmalar
 
 | Alan | Katkım |
