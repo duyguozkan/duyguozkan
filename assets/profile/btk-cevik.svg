@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="124" viewBox="-4 -6 420 124" role="img"><title>Çevik Proje Yönetimi · BTK Akademi</title><defs><linearGradient id="cert-bg" x2=".92" y2="1"><stop stop-color="#173151"/><stop offset=".72" stop-color="#09182e"/><stop offset="1" stop-color="#102442"/></linearGradient></defs><g font-family="system-ui,sans-serif">
+
+      <rect x="1" y="1" width="410" height="110" rx="19" fill="url(#cert-bg)" stroke="#ffc857" stroke-opacity=".65"/>
+      <path d="M19 2h72" stroke="#ffc857" stroke-width="2" stroke-linecap="round"/>
+      <g transform="translate(20 27)" stroke="#ffc857" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <rect width="56" height="56" rx="15" fill="#0b1b32" stroke-opacity=".45"/>
+        <circle cx="28" cy="24" r="10"/><path d="M22 32l-2 13 8-4 8 4-2-13m-10-8 3 3 5-6"/>
+      </g>
+      <text x="95" y="32" fill="#ffc857" font-size="13" font-weight="700" letter-spacing="1.5">BTK AKADEMİ</text>
+      <text x="95" y="69" fill="#eef7ff" font-size="20" font-weight="700">Çevik Proje Yönetimi</text>
+      <text x="95" y="85" fill="#eef7ff" font-size="20" font-weight="700"></text>
+</g></svg>

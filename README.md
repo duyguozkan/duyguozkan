@@ -101,22 +101,12 @@ Go ile bir API’nin mobil uygulamadan gelen istekleri nasıl işlediğini, Post
 
 ## BTK Akademi sertifikalarım
 
-<img width="100%" src="assets/profile/certificates.svg" alt="BTK Akademi sertifikaları · Flutter ile Mobil Uygulama Geliştirme, Sistem Mühendisliği, Çevik Proje Yönetimi, Proje Yönetimi, Bilgi Teknolojilerine Giriş ve A1 Seviye İngilizce.">
-
-<details>
-<summary><strong>Sertifikaları BTK Akademi’de doğrula</strong></summary>
-
-| Eğitim | Belge tarihi | Doğrulama |
-| --- | --- | --- |
-| Sistem Mühendisliği | 30.09.2026 | [Belgeyi doğrula](https://www.btkakademi.gov.tr/portal/certificate/validate?certificateId=ZA1UrgJzm9) |
-| A1 Seviye İngilizce | 30.09.2026 | [Belgeyi doğrula](https://www.btkakademi.gov.tr/portal/certificate/validate?certificateId=eK1hO4XGEv) |
-| Flutter ile Mobil Uygulama Geliştirme | 22.04.2026 | [Belgeyi doğrula](https://www.btkakademi.gov.tr/portal/certificate/validate?certificateId=NowfnqAAeg) |
-| Çevik Proje Yönetimi | 21.10.2025 | [Belgeyi doğrula](https://www.btkakademi.gov.tr/portal/certificate/validate?certificateId=lK1hwkbWEG) |
-| Proje Yönetimi | 20.10.2025 | [Belgeyi doğrula](https://www.btkakademi.gov.tr/portal/certificate/validate?certificateId=gK2haMmAyk) |
-| Bilgi Teknolojilerine Giriş | 12.10.2025 | [Belgeyi doğrula](https://www.btkakademi.gov.tr/portal/certificate/validate?certificateId=0Koh8XzMPB) |
-
-</details>
+<p align="center">
+  <a href="https://www.btkakademi.gov.tr/portal/certificate/validate?certificateId=NowfnqAAeg"><img width="49%" src="assets/profile/btk-flutter.svg" alt="Flutter ile Mobil Uygulama Geliştirme sertifikasını doğrula"></a> <a href="https://www.btkakademi.gov.tr/portal/certificate/validate?certificateId=ZA1UrgJzm9"><img width="49%" src="assets/profile/btk-sistem.svg" alt="Sistem Mühendisliği sertifikasını doğrula"></a><br>
+  <a href="https://www.btkakademi.gov.tr/portal/certificate/validate?certificateId=lK1hwkbWEG"><img width="49%" src="assets/profile/btk-cevik.svg" alt="Çevik Proje Yönetimi sertifikasını doğrula"></a> <a href="https://www.btkakademi.gov.tr/portal/certificate/validate?certificateId=gK2haMmAyk"><img width="49%" src="assets/profile/btk-proje.svg" alt="Proje Yönetimi sertifikasını doğrula"></a><br>
+  <a href="https://www.btkakademi.gov.tr/portal/certificate/validate?certificateId=0Koh8XzMPB"><img width="49%" src="assets/profile/btk-bilgi.svg" alt="Bilgi Teknolojilerine Giriş sertifikasını doğrula"></a> <a href="https://www.btkakademi.gov.tr/portal/certificate/validate?certificateId=eK1hO4XGEv"><img width="49%" src="assets/profile/btk-a1.svg" alt="A1 Seviye İngilizce sertifikasını doğrula"></a>
+</p>
 
 ## İletişim
 
-[LinkedIn üzerinden bana ulaşabilirsiniz.](https://www.linkedin.com/in/duyguozkan-/)
+<a href="https://www.linkedin.com/in/duyguozkan-/"><img src="assets/profile/linkedin.svg" width="218" alt="Duygu Özkan’ın LinkedIn profili"></a>
