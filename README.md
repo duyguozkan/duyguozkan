@@ -10,8 +10,7 @@
   <a href="https://bugunnereye.meccode.com"><img alt="BugünNereye uygulamasını keşfet" src="https://img.shields.io/badge/BUG%C3%9CNNEREYE-UYGULAMAYI%20KE%C5%9EFET-FFC857?style=for-the-badge&amp;labelColor=101D34&amp;logo=android&amp;logoColor=white"></a>
   <a href="https://github.com/duyguozkan/bugunnereye-tanitim"><img alt="BugünNereye tanıtım deposu" src="https://img.shields.io/badge/GITHUB-PROJE%20V%C4%B0TR%C4%B0N%C4%B0-168CCC?style=for-the-badge&amp;labelColor=101D34&amp;logo=github&amp;logoColor=white"></a>
   <a href="https://www.linkedin.com/in/duyguozkan-/"><img alt="Duygu Özkan LinkedIn profili" src="https://img.shields.io/badge/LinkedIn-PROF%C4%B0L-0A66C2?style=for-the-badge&amp;labelColor=101D34"></a>
-  <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=duyguozkan%40meccode.com"><img alt="Duygu Özkan’a e-posta gönder" src="https://img.shields.io/badge/E--POSTA-G%C3%96NDER-168CCC?style=for-the-badge&amp;labelColor=101D34&amp;logo=maildotru&amp;logoColor=white"></a><br>
-  <a href="mailto:duyguozkan@meccode.com">duyguozkan@meccode.com</a>
+  <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=duyguozkan%40meccode.com"><img alt="Duygu Özkan’a e-posta gönder" src="https://img.shields.io/badge/E--POSTA-G%C3%96NDER-168CCC?style=for-the-badge&amp;labelColor=101D34&amp;logo=maildotru&amp;logoColor=white"></a>
 </p>
 
 ## Hakkımda
