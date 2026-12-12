@@ -7,5 +7,5 @@
   </g>
   <text x="31" y="19.4" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="bold" fill="#9ce3ff">About me in English</text>
   <path d="M164 7v16" stroke="#347eac"/>
-  <path d="M171 12.5l5 5 5-5" fill="none" stroke="#ffca45" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M171 20l10-10m-9 0h9v9" fill="none" stroke="#ffca45" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>
