@@ -20,6 +20,17 @@ Ekip arkadaşlarımla birlikte geliştirdiğimiz **BugünNereye** projesinde eki
 
 Oyun tasarımında en çok hikâye kurgusu ve oyuncuların birbirleriyle nasıl etkileşim kuracağı üzerine düşünmekten keyif alıyorum. Tasarladığım çok oyunculu **Malikâne Sakinleri** oyununu BugünNereye’nin **OYUN** sayfasında yayımladım.
 
+<details>
+<summary><strong>About me in English</strong></summary>
+
+I’m a second-year Computer Programming student at Yozgat Bozok University. I build mobile interfaces with Flutter and Dart, and I’m learning how apps communicate with a server and store data.
+
+I lead the student team behind [BugünNereye](https://bugunnereye.meccode.com), an Android app for exploring the city with friends. I coordinate our work, design screens, bring the team’s features together and test them on Android devices. The project gives me a chance to put what I learned in BTK Akademi’s Flutter and project management courses into practice.
+
+I’m also interested in how stories and player interactions shape a game. I designed *Malikâne Sakinleri*, a multiplayer game available in the app’s OYUN section.
+
+</details>
+
 ## Öne çıkan proje · BugünNereye
 
 <table>
@@ -53,29 +64,30 @@ Oyun tasarımında en çok hikâye kurgusu ve oyuncuların birbirleriyle nasıl 
 | **Test ve yayın** | Android testleri, APK yayını ve güncelleme süreci |
 | **Oyun tasarımı** | *Malikâne Sakinleri* oyununun tasarımı |
 
-## Çalıştığım teknolojiler
+## Eğitim
+
+**Yozgat Bozok Üniversitesi** · Bilgisayar Programcılığı  
+Ön lisans · Uzaktan eğitim · 2. sınıf · Devam ediyor
+
+## Kullandığım teknolojiler ve araçlar
 
 **Mobil**  
 <img alt="Flutter" src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&amp;logo=flutter&amp;logoColor=white">
 <img alt="Dart" src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&amp;logo=dart&amp;logoColor=white">
-
-**Sunucu ve veri**  
-<img alt="Go" src="https://img.shields.io/badge/Go-007D9C?style=for-the-badge&amp;logo=go&amp;logoColor=white">
-<img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&amp;logo=postgresql&amp;logoColor=white">  
-<a href="https://www.openapis.org/"><img width="72" height="72" alt="OpenAPI" src="assets/profile/openapi.svg"></a>
-<img width="72" height="72" alt="SQL" src="assets/profile/sql.svg">
 
 **Geliştirme araçları**  
 <img alt="GitHub" src="https://img.shields.io/badge/GitHub-24292F?style=for-the-badge&amp;logo=github&amp;logoColor=white">  
 <a href="https://git-scm.com/"><img width="72" height="72" alt="Git" src="https://skillicons.dev/icons?i=git"></a>
 <a href="https://github.com/features/actions"><img width="72" height="72" alt="GitHub Actions" src="https://skillicons.dev/icons?i=githubactions"></a>
 
-<details>
-<summary><strong>English profile</strong></summary>
+## Öğrenmeye devam ettiğim teknolojiler
 
-I’m a Computer Programming student. I lead the development of [BugünNereye](https://bugunnereye.meccode.com), an Android app for discovering local places, sharing discoveries and completing team challenges. The app uses Flutter with a Go backend and PostgreSQL.
+Go ile bir API’nin mobil uygulamadan gelen istekleri nasıl işlediğini, PostgreSQL ve PostGIS ile konum verilerinin nasıl saklanıp sorgulandığını öğreniyorum.
 
-</details>
+<img alt="Go" src="https://img.shields.io/badge/Go-007D9C?style=for-the-badge&amp;logo=go&amp;logoColor=white">
+<img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&amp;logo=postgresql&amp;logoColor=white">  
+<a href="https://www.openapis.org/"><img width="72" height="72" alt="OpenAPI" src="assets/profile/openapi.svg"></a>
+<img width="72" height="72" alt="SQL" src="assets/profile/sql.svg">
 
 <img width="100%" src="assets/profile/divider.svg" alt="">
 
@@ -90,3 +102,21 @@ I’m a Computer Programming student. I lead the development of [BugünNereye](h
 ## BTK Akademi sertifikalarım
 
 <img width="100%" src="assets/profile/certificates.svg" alt="BTK Akademi sertifikaları · Flutter ile Mobil Uygulama Geliştirme, Sistem Mühendisliği, Çevik Proje Yönetimi, Proje Yönetimi, Bilgi Teknolojilerine Giriş ve A1 Seviye İngilizce.">
+
+<details>
+<summary><strong>Sertifikaları BTK Akademi’de doğrula</strong></summary>
+
+| Eğitim | Belge tarihi | Doğrulama |
+| --- | --- | --- |
+| Sistem Mühendisliği | 30.09.2026 | [Belgeyi doğrula](https://www.btkakademi.gov.tr/portal/certificate/validate?certificateId=ZA1UrgJzm9) |
+| A1 Seviye İngilizce | 30.09.2026 | [Belgeyi doğrula](https://www.btkakademi.gov.tr/portal/certificate/validate?certificateId=eK1hO4XGEv) |
+| Flutter ile Mobil Uygulama Geliştirme | 22.04.2026 | [Belgeyi doğrula](https://www.btkakademi.gov.tr/portal/certificate/validate?certificateId=NowfnqAAeg) |
+| Çevik Proje Yönetimi | 21.10.2025 | [Belgeyi doğrula](https://www.btkakademi.gov.tr/portal/certificate/validate?certificateId=lK1hwkbWEG) |
+| Proje Yönetimi | 20.10.2025 | [Belgeyi doğrula](https://www.btkakademi.gov.tr/portal/certificate/validate?certificateId=gK2haMmAyk) |
+| Bilgi Teknolojilerine Giriş | 12.10.2025 | [Belgeyi doğrula](https://www.btkakademi.gov.tr/portal/certificate/validate?certificateId=0Koh8XzMPB) |
+
+</details>
+
+## İletişim
+
+[LinkedIn üzerinden bana ulaşabilirsiniz.](https://www.linkedin.com/in/duyguozkan-/)
